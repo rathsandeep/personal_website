@@ -1,0 +1,17 @@
+---
+layout: page
+permalink: /talks/
+title: talks
+nav: true
+nav_order: 4
+---
+
+<h3>Invited seminars</h3>
+{% include talks_timeline.liquid items=site.data.talks.seminars kind='seminar' cutoff=2022 %}
+
+<h3>Conference presentations</h3>
+{% include talks_timeline.liquid items=site.data.talks.conferences kind='conference' cutoff=2022 %}
+
+<h3>Panels and other events</h3>
+{% assign other_events = site.data.talks.panels | concat: site.data.talks.industry | concat: site.data.talks.meetings %}
+{% include talks_timeline.liquid items=other_events kind='event' cutoff=0 %}

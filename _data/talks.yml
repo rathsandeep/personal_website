@@ -1,0 +1,259 @@
+# Talks and events, from the detailed CV. Newest first within each group.
+# Items with home: true appear on the home page (first 4).
+
+panels:
+  - title: "Building India's Digital Health Ecosystem"
+    role: Panel moderator
+    event: NABH Patient Safety Conference
+    location: New Delhi
+    year: 2026
+    home: true
+  - title: "Operationalising AI: Aligning Workflows and Measuring Impact in Hospital Settings"
+    role: Panel moderator
+    event: ISB Healthcare 4.0
+    location: Hyderabad
+    year: 2026
+    home: true
+  - title: "Operationalizing AI in Healthcare"
+    role: Panel moderator
+    event: ISB Healthcare Catalyst
+    location: Hyderabad
+    year: 2026
+  - title: "Data Science and Digital Technologies in Healthcare Administration"
+    role: Panel moderator
+    event: ISB Insights Forum
+    location: Mohali
+    year: 2025
+
+industry:
+  - event: "Talk on telehealth delivery, Digi Health Conclave, Department of Health, Medical Education & Family Welfare, Government of Jharkhand"
+    short_event: "Talk on telehealth delivery, Digi Health Conclave, Government of Jharkhand" # used on the home page
+    role: Speaker
+    location: Ranchi
+    year: 2026
+    home: true
+  - event: Yashoda Hospitals AI 2.0 Workshop
+    role: Speaker
+    location: Hyderabad
+    year: 2026
+    home: true
+  - event: Sindhu Hospital
+    role: Speaker
+    location: Hyderabad
+    year: 2025
+  - event: ApMoSys Technologies
+    role: Speaker
+    location: Mumbai
+    year: 2025
+
+meetings: # policy workshops and meetings attended (CV: Service to ISB, Meeting Attendee)
+  - event: "SAHI (Strategy for Artificial Intelligence in Healthcare for India) Implementation Roadmap Writing Workshop"
+    note: participant
+    location: Ashoka University, Sonipat
+    year: 2026
+  - event: Care Coordination Model (CCM) Community of Practice
+    note: member, 2026–present
+    location: online
+    year: 2026
+  - event: Convergence Workshop on National Strategy for AI in Healthcare
+    note: participant
+    location: Vijayawada
+    year: 2025
+  - event: ABDM 2.0 Consultation Workshop
+    note: participant
+    location: IIIT Hyderabad
+    year: 2025
+
+seminars:
+  - event: UCLA Anderson School of Management
+    location: Los Angeles, CA
+    year: 2027
+    note: scheduled
+  - event: Paul Merage School of Business, UC Irvine
+    location: Irvine, CA
+    year: 2027
+    note: scheduled
+  - event: Ivey Business School, Western University
+    location: London, Ontario
+    year: 2027
+    note: scheduled
+  - event: ISB Insights Forum
+    location: Mohali
+    year: 2025
+  - event: Indian School of Business
+    location: Hyderabad
+    year: 2024
+  - event: University of Kansas School of Business
+    location: Lawrence, KS
+    year: 2024
+  - event: Workshop in Management Science
+    location: San Pedro de Atacama, Chile
+    year: 2023
+  - event: Carlson School of Management, University of Minnesota
+    location: Minneapolis, MN
+    year: 2023
+  - event: Johns Hopkins Carey Business School
+    location: Baltimore, MD
+    year: 2023
+  - event: Robert H. Smith School of Business, University of Maryland
+    location: College Park, MD
+    year: 2023
+  - event: UNC Kenan-Flagler Center for the Business of Health Faculty Research Share Session
+    location: Chapel Hill, NC
+    year: 2023
+  - event: Midwest Healthcare Workshop, Gies College of Business, UIUC
+    location: Champaign, IL
+    year: 2023
+  - event: Department of Statistics and Operations Research, UNC
+    location: Chapel Hill, NC
+    year: 2023
+  - event: Sloan School of Management, MIT
+    location: Cambridge, MA
+    year: 2023
+  - event: Carroll School of Management, Boston College
+    location: Chestnut Hill, MA
+    year: 2023
+  - event: NC State Doing Good with OM/OR Workshop
+    location: Raleigh, NC
+    year: 2022
+  - event: Kelley School of Business, Indiana University, Consortium Friday Seminar Series (online)
+    year: 2021
+  - event: UNC Business of Healthcare Convocation
+    location: Chapel Hill
+    year: 2019
+  - event: Kenan-Flagler Business School, University of North Carolina
+    location: Chapel Hill
+    year: 2015
+  - event: Communication, Networks and Systems Seminar, University of Southern California
+    location: Los Angeles
+    year: 2015
+  - event: Southern California OR/OM Day
+    location: Los Angeles
+    year: 2015
+  - event: DOTM Colloquium Series, UCLA Anderson
+    location: Los Angeles
+    year: 2015
+
+conferences: # one row per presentation; the talks page groups these by year
+  - year: 2025
+    event: INFORMS Annual Meeting
+    location: Atlanta
+    paper: "Data-Driven Approach to the Surgical Block Release Decision"
+  - year: 2025
+    event: POMS Annual Meeting
+    location: Atlanta
+    paper: "Data-Driven Approach to the Surgical Block Release Decision"
+  - year: 2025
+    event: INFORMS Annual Meeting
+    location: Atlanta
+    paper: "Multilocation, Dynamic Staff Planning for a Healthcare System"
+    note: presented by co-author
+  - year: 2024
+    event: INFORMS Annual Meeting
+    location: Seattle
+    paper: "Data-Driven Approach to the Surgical Block Release Decision"
+  - year: 2023
+    event: INFORMS Annual Meeting
+    location: Phoenix
+    paper: "Data-Driven Approach to the Surgical Block Release Decision"
+  - year: 2023
+    event: POMS Annual Meeting
+    location: Orlando
+    paper: "Multilocation, Dynamic Staff Planning for a Healthcare System"
+  - year: 2022
+    event: INFORMS Annual Meeting
+    location: Indianapolis
+    paper: "Data-Driven Workforce Planning for Healthcare Organizations"
+  - year: 2022
+    event: POMS CHOM Research-in-Practice Showcase
+    location: online
+    paper: "Data-Driven Surgical Tray Optimization to Improve Operating Room Efficiency"
+  - year: 2022
+    event: POMS Annual Meeting
+    location: online
+    paper: "Data-Driven Surgical Tray Optimization to Improve Operating Room Efficiency"
+  - year: 2022
+    event: POMS Annual Meeting
+    location: online
+    paper: "Appointment Scheduling with Off-line Discretionary Work"
+  - year: 2022
+    event: MSOM Conference
+    location: Munich
+    paper: "Collaborative Care for Mental and Physical Health"
+  - year: 2022
+    event: POMS Annual Meeting
+    location: online
+    paper: "Collaborative Care for Mental and Physical Health"
+  - year: 2021
+    event: INFORMS Annual Meeting
+    location: Anaheim
+    paper: "Appointment Scheduling with Off-line Discretionary Work"
+  - year: 2021
+    event: MSOM Conference
+    location: online
+    paper: "Collaborative Care for Mental and Physical Health"
+  - year: 2021
+    event: POMS Annual Meeting
+    location: online
+    paper: "Collaborative Care for Mental and Physical Health"
+  - year: 2019
+    event: INFORMS Annual Meeting
+    location: Seattle
+    paper: "Collaborative Care for Mental and Physical Health"
+  - year: 2019
+    event: INFORMS Healthcare
+    location: Boston
+    paper: "Collaborative Care for Mental and Physical Health"
+  - year: 2019
+    event: MSOM Conference
+    location: Singapore
+    paper: "Staff Planning for Anesthesiologists"
+  - year: 2019
+    event: INFORMS Annual Meeting
+    location: Seattle
+    paper: "Staff Planning for Anesthesiologists"
+  - year: 2019
+    event: INFORMS Healthcare
+    location: Boston
+    paper: "Staff Planning for Anesthesiologists"
+  - year: 2018
+    event: INFORMS Annual Meeting
+    location: Phoenix
+    paper: "Collaborative Care for Mental and Physical Health"
+  - year: 2018
+    event: MSOM Conference
+    location: Dallas
+    paper: "Staff Planning for Anesthesiologists"
+  - year: 2018
+    event: INFORMS Annual Meeting
+    location: Phoenix
+    paper: "Staff Planning for Anesthesiologists"
+    note: presented by co-author
+  - year: 2017
+    event: INFORMS Annual Meeting
+    location: Houston
+    paper: "Staff Planning for Anesthesiologists"
+  - year: 2017
+    event: INFORMS Healthcare
+    location: Rotterdam
+    paper: "Integrated Staff and Room Scheduling for Surgeries"
+  - year: 2016
+    event: INFORMS Annual Meeting
+    location: Nashville
+    paper: "Staff Planning for Anesthesiologists"
+  - year: 2016
+    event: INFORMS Annual Meeting
+    location: Nashville
+    paper: "Integrated Staff and Room Scheduling for Surgeries"
+  - year: 2015
+    event: INFORMS Annual Meeting
+    location: Philadelphia
+    paper: "Integrated Staff and Room Scheduling for Surgeries"
+  - year: 2015
+    event: INFORMS Healthcare
+    location: Nashville
+    paper: "Integrated Staff and Room Scheduling for Surgeries"
+  - year: 2014
+    event: INFORMS Annual Meeting
+    location: San Francisco
+    paper: "Planning for HIV Screening, Testing, and Care"
