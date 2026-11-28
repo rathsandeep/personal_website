@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://rathsandeep.net/sitemap.xml
